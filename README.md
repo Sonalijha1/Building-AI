@@ -56,4 +56,3 @@ To improve accuracy, the model could incorporate nonlinear features, regional da
 * [Finnish Summer Cottage by Kallerna](https://commons.wikimedia.org/wiki/File:Finnish_summer_cottage.jpg) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 
 
-I can help you add charts, simulate predictions, or refine the model description further. Just let me know what you'd like to enhance.
